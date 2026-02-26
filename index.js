@@ -8,7 +8,7 @@ const mongoose=require("mongoose");
 //     process.exit(1);
 //    }
 // }
-mongoose.connect("mongodb+srv://shortasapz_db_user:bC2UiLBg2CpR6d@cluster0.42desb3.mongodb.net/todo_2");
+mongoose.connect("mongodb+srv://shortasapz_db_user:@cluster0.42desb3.mongodb.net/todo_2");
 
 const express = require("express");
 const {UserModel, TodoModel} = require("./db");
